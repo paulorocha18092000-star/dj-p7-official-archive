@@ -1,26 +1,16 @@
-/*
-  CADASTRO DOS LANÇAMENTOS
-  Edite este arquivo para adicionar seus projetos.
-  Campos: title, type (Álbum/EP/Single), year, date, cover, spotify, youtube.
-  Use o caminho de uma imagem, por exemplo: "assets/minha-capa.jpg".
-*/
+// DJ P7 Official Archive — catálogo inicial de projetos.
+// Datas e capas não confirmadas ficam vazias para não inventar informações.
+// Os links apontam para as páginas públicas gerais do artista e do canal.
+
 const releases = [
-  {
-    title: "P7 PRIME",
-    type: "Álbum",
-    year: "2026",
-    date: "07/06/2026",
-    cover: "",
-    spotify: "",
-    youtube: ""
-  },
-  {
-    title: "FUNK DELUXE 6",
-    type: "Álbum",
-    year: "2026",
-    date: "",
-    cover: "",
-    spotify: "",
-    youtube: ""
-  }
+  { title: "P7 PRIME", type: "Álbum", year: "2026", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "FUNK DELUXE 6", type: "Álbum", year: "2026", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "MIXTAPE - NATAL DO P7 (Vol.3)", type: "Mixtape", year: "2025", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "FUNK DELUXE 5", type: "Álbum", year: "2025", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "ELEMENT OF BRAZILIAN FUNK", type: "Projeto", year: "", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "BARULHANDO AS FAVELAS", type: "Álbum", year: "2024", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "FUNK DELUXE 4", type: "Álbum", year: "2024", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "012023", type: "Projeto", year: "2023", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "RITMO DA ZONA LESTE (MIXTAPE)", type: "Mixtape", year: "2023", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" },
+  { title: "FUNK DELUXE 3", type: "Álbum", year: "2023", date: "", cover: "", spotify: "https://open.spotify.com/artist/6mACLfkeOp2ZwZWyrbLIMM", youtube: "https://www.youtube.com/@p7mulekedaora/playlists" }
 ];
