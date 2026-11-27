@@ -35,20 +35,27 @@
 
 <section class="section discography" id="discografia">
   <div class="section-heading"><div><div class="eyebrow">O CATÁLOGO</div><h2>DISCOGRAFIA<span class="gold-dot">.</span></h2></div><div class="heading-note">TODOS OS LANÇAMENTOS<br>EM UM SÓ LUGAR.</div></div>
-  <div class="catalog-tools"><div class="filter-list" role="group" aria-label="Filtrar lançamentos"><button class="filter active" data-filter="Todos">Tudo <small>00</small></button><button class="filter" data-filter="Álbum">Álbuns</button><button class="filter" data-filter="EP">EPs</button><button class="filter" data-filter="Single">Singles</button><button class="filter" data-filter="Participação">Colaborações</button></div><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Buscar lançamento"></label></div>
+  <div class="catalog-tools"><div class="filter-list" role="group" aria-label="Filtrar lançamentos">
+    <button class="filter active" data-filter="Todos">Tudo <small>00</small></button>
+    <button class="filter" data-filter="Álbum">Álbuns</button>
+    <button class="filter" data-filter="EP">EPs</button>
+    <button class="filter" data-filter="Single">Singles</button>
+    <button class="filter" data-filter="Mixtape">Mixtapes</button>
+    <button class="filter" data-filter="Projeto">Projetos</button>
+    <button class="filter" data-filter="Participação">Colaborações</button>
+  </div><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Buscar lançamento"></label></div>
   <div class="catalog-status"><span><i class="status-dot"></i> ARQUIVO EM CONSTRUÇÃO</span><span id="result-count">0 REGISTROS</span></div>
-  <div class="release-grid" id="release-grid">
-    <article class="release-card skeleton-card"><div class="cover cover-a"><div class="cover-code">P7<br><small>ARCHIVE</small></div><span class="cover-label">CAPA DO LANÇAMENTO</span></div><div class="release-meta"><span>ANO</span><span>ÁLBUM</span></div><h3>Seu próximo lançamento</h3><p>Adicione este registro pelo painel administrativo.</p></article>
-    <article class="release-card skeleton-card"><div class="cover cover-b"><div class="cover-code">P7<br><small>ARCHIVE</small></div><span class="cover-label">CAPA DO LANÇAMENTO</span></div><div class="release-meta"><span>ANO</span><span>SINGLE</span></div><h3>Um novo capítulo</h3><p>Capas, faixas e links reunidos em um só lugar.</p></article>
-    <article class="release-card skeleton-card"><div class="cover cover-c"><div class="cover-code">P7<br><small>ARCHIVE</small></div><span class="cover-label">CAPA DO LANÇAMENTO</span></div><div class="release-meta"><span>ANO</span><span>EP</span></div><h3>Memória musical</h3><p>O catálogo será preenchido com seus lançamentos reais.</p></article>
+  <div class="release-grid" id="release-grid" aria-live="polite">
+    <p class="catalog-loading">Carregando lançamentos do arquivo...</p>
   </div>
   <div class="catalog-footer"><span>O ACERVO É ATUALIZADO CONFORME NOVOS REGISTROS.</span><a href="admin.html">ÁREA ADMINISTRATIVA ↗</a></div>
 </section>
 
-<section class="timeline-section" id="cronologia"><div class="section timeline-inner"><div class="section-heading"><div><div class="eyebrow">A TRAJETÓRIA</div><h2>LINHA DO <em>TEMPO.</em></h2></div><p class="heading-note">CADA ANO, UMA FASE.<br>CADA FAIXA, UMA HISTÓRIA.</p></div><div class="timeline-empty"><span class="timeline-symbol">✳</span><div><b>A HISTÓRIA SERÁ ORGANIZADA AQUI.</b><p>Os lançamentos serão agrupados por ano para mostrar a evolução da discografia.</p></div><span class="timeline-line"></span></div></div></section>
+<section class="timeline-section" id="cronologia"><div class="section timeline-inner"><div class="section-heading"><div><div class="eyebrow">A TRAJETÓRIA</div><h2>LINHA DO <em>TEMPO.</em></h2></div><p class="heading-note">CADA ANO, UMA FASE.<br>CADA FAIXA, UMA HISTÓRIA.</p></div><div class="timeline-empty" id="timeline-list"><span class="timeline-symbol">✳</span><div><b>A HISTÓRIA SERÁ ORGANIZADA AQUI.</b><p>Os lançamentos serão agrupados por ano para mostrar a evolução da discografia.</p></div><span class="timeline-line"></span></div></div></section>
 
 <section class="about-section section" id="sobre"><div class="about-left"><div class="eyebrow">SOBRE O PROJETO</div><h2>UM ARQUIVO.<br><em>UMA HISTÓRIA.</em></h2></div><div class="about-right"><p class="about-lead">O DJ P7 Official Archive nasce para preservar e organizar a trajetória musical de DJ P7.</p><p>Um espaço dedicado aos lançamentos oficiais, projetos especiais, participações e registros de cada fase — com informações reunidas em uma única plataforma.</p><div class="signature">DJ P7 <span>— OFFICIAL ARCHIVE</span></div></div></section>
 </main>
 <footer class="site-footer"><a class="brand" href="#"><span class="brand-mark">P<span>7</span></span><span class="brand-copy"><b>DJ P7</b><small>OFFICIAL ARCHIVE</small></span></a><span>© <span id="year"></span> DJ P7. TODOS OS DIREITOS RESERVADOS.</span><a href="#top">VOLTAR AO TOPO ↑</a></footer>
+<script src="releases.js"></script>
 <script src="app.js"></script>
 </body></html>
