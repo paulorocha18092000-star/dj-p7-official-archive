@@ -1,89 +1,54 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="DJ P7 Official Archive — discografia, álbuns, EPs e singles.">
-  <title>DJ P7 — Official Archive</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="DJ P7 Official Archive — arquivo oficial de lançamentos.">
+<title>DJ P7 — Official Archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="topline"></div>
-  <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="DJ P7 início">
-      <span class="brand-mark">P7</span>
-      <span class="brand-copy"><strong>DJ P7</strong><small>OFFICIAL ARCHIVE</small></span>
-    </a>
-    <nav class="main-nav" aria-label="Navegação principal">
-      <a href="#discografia">Discografia</a>
-      <a href="#sobre">Sobre</a>
-    </nav>
-    <a class="header-link" href="#discografia">EXPLORAR <span>↗</span></a>
-  </header>
+<div class="topline"></div>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="DJ P7 Official Archive"><span class="brand-mark">P<span>7</span></span><span class="brand-copy"><b>DJ P7</b><small>OFFICIAL ARCHIVE</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+  <nav id="main-nav"><a href="#discografia">Discografia</a><a href="#cronologia">Cronologia</a><a href="#sobre">O arquivo</a></nav>
+  <a class="header-action" href="#discografia">EXPLORAR ARQUIVO <span>↗</span></a>
+</header>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-grain"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span></span> ARQUIVO MUSICAL OFICIAL</p>
-        <h1>A HISTÓRIA<br>EM CADA <em>LANÇAMENTO.</em></h1>
-        <p class="hero-description">Uma coleção da trajetória musical de DJ P7.<br>Álbuns, EPs, singles e colaborações em um só lugar.</p>
-        <a class="gold-button" href="#discografia">VER DISCOGRAFIA <span>↓</span></a>
-      </div>
-      <div class="hero-side-note">MÚSICA · MEMÓRIA · LEGADO</div>
-      <div class="hero-index">P7 / ARCHIVE — 001</div>
-    </section>
+<main>
+<section class="hero">
+  <div class="hero-grain"></div><div class="hero-orbit"></div>
+  <div class="hero-content">
+    <div class="eyebrow"><i></i> UM REGISTRO DA TRAJETÓRIA MUSICAL</div>
+    <h1>CADA LANÇAMENTO.<br><em>UM CAPÍTULO.</em></h1>
+    <p>O arquivo oficial de DJ P7. Uma coleção de álbuns, EPs, singles e colaborações que documenta cada fase da trajetória.</p>
+    <div class="hero-actions"><a class="button button-gold" href="#discografia">EXPLORAR DISCOGRAFIA <span>↓</span></a><a class="text-action" href="#sobre">CONHEÇA O ARQUIVO <span>↗</span></a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="giant-p7">P7</div><div class="art-caption">MÚSICA · MEMÓRIA · LEGADO</div><div class="art-index">OFFICIAL<br>COLLECTION<br><b>001—∞</b></div></div>
+  <div class="hero-bottom"><span>ARQUIVO DIGITAL INDEPENDENTE</span><span>DESDE O PRIMEIRO BEAT <b>✳</b></span></div>
+</section>
 
-    <section class="intro-strip">
-      <span>DJ P7</span><i></i><span>DISCOGRAFIA</span><i></i><span>DESDE O INÍCIO</span>
-    </section>
+<section class="intro-strip"><div><span class="strip-number">01</span><span>UM CATÁLOGO ORGANIZADO</span></div><p>Da primeira faixa ao lançamento mais recente.</p></section>
 
-    <section class="discography section-wrap" id="discografia">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">CATÁLOGO</p>
-          <h2>DISCOGRAFIA<span>.</span></h2>
-        </div>
-        <p class="section-note">Todos os lançamentos.<br>Toda a trajetória.</p>
-      </div>
+<section class="section discography" id="discografia">
+  <div class="section-heading"><div><div class="eyebrow">O CATÁLOGO</div><h2>DISCOGRAFIA<span class="gold-dot">.</span></h2></div><div class="heading-note">TODOS OS LANÇAMENTOS<br>EM UM SÓ LUGAR.</div></div>
+  <div class="catalog-tools"><div class="filter-list" role="group" aria-label="Filtrar lançamentos"><button class="filter active" data-filter="Todos">Tudo <small>00</small></button><button class="filter" data-filter="Álbum">Álbuns</button><button class="filter" data-filter="EP">EPs</button><button class="filter" data-filter="Single">Singles</button><button class="filter" data-filter="Participação">Colaborações</button></div><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Buscar lançamento"></label></div>
+  <div class="catalog-status"><span><i class="status-dot"></i> ARQUIVO EM CONSTRUÇÃO</span><span id="result-count">0 REGISTROS</span></div>
+  <div class="release-grid" id="release-grid">
+    <article class="release-card skeleton-card"><div class="cover cover-a"><div class="cover-code">P7<br><small>ARCHIVE</small></div><span class="cover-label">CAPA DO LANÇAMENTO</span></div><div class="release-meta"><span>ANO</span><span>ÁLBUM</span></div><h3>Seu próximo lançamento</h3><p>Adicione este registro pelo painel administrativo.</p></article>
+    <article class="release-card skeleton-card"><div class="cover cover-b"><div class="cover-code">P7<br><small>ARCHIVE</small></div><span class="cover-label">CAPA DO LANÇAMENTO</span></div><div class="release-meta"><span>ANO</span><span>SINGLE</span></div><h3>Um novo capítulo</h3><p>Capas, faixas e links reunidos em um só lugar.</p></article>
+    <article class="release-card skeleton-card"><div class="cover cover-c"><div class="cover-code">P7<br><small>ARCHIVE</small></div><span class="cover-label">CAPA DO LANÇAMENTO</span></div><div class="release-meta"><span>ANO</span><span>EP</span></div><h3>Memória musical</h3><p>O catálogo será preenchido com seus lançamentos reais.</p></article>
+  </div>
+  <div class="catalog-footer"><span>O ACERVO É ATUALIZADO CONFORME NOVOS REGISTROS.</span><a href="admin.html">ÁREA ADMINISTRATIVA ↗</a></div>
+</section>
 
-      <div class="toolbar">
-        <div class="filters" role="group" aria-label="Filtrar lançamentos">
-          <button class="filter active" data-filter="Todos">Todos</button>
-          <button class="filter" data-filter="Álbum">Álbuns</button>
-          <button class="filter" data-filter="EP">EPs</button>
-          <button class="filter" data-filter="Single">Singles</button>
-        </div>
-        <label class="search-box">
-          <span>⌕</span>
-          <input id="search" type="search" placeholder="Buscar lançamento..." aria-label="Buscar lançamento">
-        </label>
-      </div>
+<section class="timeline-section" id="cronologia"><div class="section timeline-inner"><div class="section-heading"><div><div class="eyebrow">A TRAJETÓRIA</div><h2>LINHA DO <em>TEMPO.</em></h2></div><p class="heading-note">CADA ANO, UMA FASE.<br>CADA FAIXA, UMA HISTÓRIA.</p></div><div class="timeline-empty"><span class="timeline-symbol">✳</span><div><b>A HISTÓRIA SERÁ ORGANIZADA AQUI.</b><p>Os lançamentos serão agrupados por ano para mostrar a evolução da discografia.</p></div><span class="timeline-line"></span></div></div></section>
 
-      <div class="release-grid" id="release-grid" aria-live="polite"></div>
-      <p class="empty-state" id="empty-state" hidden>Nenhum lançamento encontrado. Tente outra busca.</p>
-    </section>
-
-    <section class="about section-wrap" id="sobre">
-      <div class="about-label">01 / SOBRE O ARQUIVO</div>
-      <div>
-        <p class="eyebrow">DJ P7 — OFFICIAL ARCHIVE</p>
-        <h2>UMA TRAJETÓRIA<br>CONTADA EM <em>MÚSICA.</em></h2>
-        <p>Este espaço reúne os lançamentos de DJ P7 em um catálogo organizado, feito para preservar a história de cada projeto e facilitar o acesso às plataformas de música.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand" href="#inicio"><span class="brand-mark">P7</span><span class="brand-copy"><strong>DJ P7</strong><small>OFFICIAL ARCHIVE</small></span></a>
-    <span>© <span id="year"></span> DJ P7. TODOS OS DIREITOS RESERVADOS.</span>
-    <a href="#inicio" class="back-top">VOLTAR AO TOPO ↑</a>
-  </footer>
-  <script src="releases.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+<section class="about-section section" id="sobre"><div class="about-left"><div class="eyebrow">SOBRE O PROJETO</div><h2>UM ARQUIVO.<br><em>UMA HISTÓRIA.</em></h2></div><div class="about-right"><p class="about-lead">O DJ P7 Official Archive nasce para preservar e organizar a trajetória musical de DJ P7.</p><p>Um espaço dedicado aos lançamentos oficiais, projetos especiais, participações e registros de cada fase — com informações reunidas em uma única plataforma.</p><div class="signature">DJ P7 <span>— OFFICIAL ARCHIVE</span></div></div></section>
+</main>
+<footer class="site-footer"><a class="brand" href="#"><span class="brand-mark">P<span>7</span></span><span class="brand-copy"><b>DJ P7</b><small>OFFICIAL ARCHIVE</small></span></a><span>© <span id="year"></span> DJ P7. TODOS OS DIREITOS RESERVADOS.</span><a href="#top">VOLTAR AO TOPO ↑</a></footer>
+<script src="app.js"></script>
+</body></html>
